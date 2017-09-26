@@ -1,1 +1,1 @@
-[Hello](Hello)Some text
+[Hello](Hello)
