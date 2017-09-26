@@ -1,1 +1,2 @@
-[Home](Home)[Second](Second page)
+[[Home|Home]]
+[[Second|Second page]]
