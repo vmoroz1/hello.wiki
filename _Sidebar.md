@@ -1,3 +1,3 @@
-[[Home|Home]]
+[[Home page|Home]]
 
-[[Second|Second page]]
+[[Second page|Second page]]
